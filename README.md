@@ -1,6 +1,14 @@
+<img height=500 width=1000 src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTI0YnljNHR4ODk4YXVhdTV6bnk1dXAwYTJ4Z3o4MnM1c3Y4ODRwayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/fHRP7nAicEggw/giphy.gif"/>
+
 ## @getalextucker
 ### Data Engineer
-Based out of LA
+🌎 Based out of LA
+
+🪖 Vet that codes
+
+### Connect With Me
+<img height="25" width="32" src="https://github.com/getalextucker/Icons/blob/main/linkedin.svg"/>Linkedin: https://www.linkedin.com/in/alexander-tucker-innovate/
+
 
 ### My Tech Stack
 #### Programming
@@ -9,7 +17,7 @@ Based out of LA
 #### Tools
 <img height="32" width="32" src="https://github.com/getalextucker/Icons/blob/main/databricks.svg" /> <img height="32" width="32" src="https://github.com/getalextucker/Icons/blob/main/aws.svg" /><img height="32" width="32" src="https://github.com/getalextucker/Icons/blob/main/apache-kafka.svg" /><img height="32" width="50" src="https://github.com/getalextucker/Icons/blob/main/fastapi.svg" />
 
-⚡ Fun fact: I am vet that codes
+
 
 <!---
 getalextucker/getalextucker is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
